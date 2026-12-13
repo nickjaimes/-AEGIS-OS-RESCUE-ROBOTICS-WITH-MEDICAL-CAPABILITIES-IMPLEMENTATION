@@ -899,3 +899,9 @@ Powered by DEEPSEEK AI RESEARCH TECHNOLOGY
 🚑 FROM DISASTER ZONES TO OPERATING TABLES - RESCUE ROBOTICS BRING HOSPITAL-LEVEL CARE TO THE FRONT LINES! ⚕️
 
 This implementation transforms emergency response from basic first aid to comprehensive medical and surgical care delivered autonomously in the most challenging environments, dramatically increasing survival rates and reducing human risk.
+
+## Index
+
+This repository is a single-document package — its complete document is this `README.md` itself, read top to bottom.
+
+*Companion file: `LICENSE`.*
